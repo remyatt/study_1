@@ -7,14 +7,14 @@ public class JavaStudyApp {
 
         System.out.println("=========#####################==");
         System.out.println("*******Welcome to the Java Study App!*******       ");
-        System.out.println("========================================");
+        System.out.println("=============######==================");
 
         while (choice != 4) {
             System.out.println("\nSelect a lesson to study:");
             System.out.println("1. Java Basics (Variables & Types)");
             System.out.println("2. Control Flow (Loops & If-statements)");
             System.out.println("3. Classes and Objects (OOP)");
-            System.out.println("4. Exit");
+            System.out.println("4. Exit from the options");
             System.out.print("\nEnter your choice: ");
 
             try {
