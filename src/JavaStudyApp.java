@@ -5,7 +5,7 @@ public class JavaStudyApp {
         Scanner scanner = new Scanner(System.in);
         int choice = 0;
 
-        System.out.println("========================================");
+        System.out.println("=========#####################==");
         System.out.println("*******Welcome to the Java Study App!*******       ");
         System.out.println("========================================");
 
